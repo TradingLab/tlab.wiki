@@ -18,11 +18,11 @@ Generates charts like this:
 ![](https://github.com/TradingLab/tlab/blob/master/GPB-USD%205.01.16b.png)
 Graph color description:
 
-Green: Raising quote values to the wining bid max value.
+Green: Raising quote values to the wining ask max value.
 
 Blue: Wanted ask/bid benefit margin, e.g. 0.0018 for EURUSD=X quotes.
 
-Red: Descending quote values to the wining ask min value. 
+Red: Descending quote values to the wining bid min value. 
  
 To dawnload symbols NASDAQ/NYSE
 
