@@ -24,7 +24,7 @@ Blue: Wanted ask/bid benefit margin, e.g. 0.0018 for EURUSD=X quote.
 
 Red: Descending quote values to the wining bid min value. 
  
-To dawnload symbols NASDAQ/NYSE
+To download symbols NASDAQ/NYSE
 
 http://stackoverflow.com/questions/5246843/how-to-get-a-complete-list-of-ticker-symbols-from-yahoo-finance
 
