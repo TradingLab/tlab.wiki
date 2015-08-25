@@ -11,7 +11,7 @@ Represents weekly captured quotes in local server (with tlrec program), FOREX sy
 *   EURSGD=X
 *   EURNOK=X
 
-Implements a ask/bid evaluator added to the graph.
+Implements an ask/bid evaluator added to the graph.
 Represent min and max profitable for bid and ask, for regular benefit margin, see Plus500 service. 
 
 Generates charts like this:
