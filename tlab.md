@@ -1,0 +1,5 @@
+Generates charts like this:
+
+
+
+
