@@ -20,7 +20,7 @@ Graph color description:
 
 Green: Raising quote values to the wining ask max value.
 
-Blue: Wanted ask/bid benefit margin, e.g. 0.0018 for EURUSD=X quotes.
+Blue: Wanted ask/bid benefit margin, e.g. 0.0018 for EURUSD=X quote.
 
 Red: Descending quote values to the wining bid min value. 
  
