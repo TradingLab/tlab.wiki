@@ -1,6 +1,6 @@
 # Trading Lab program, tlab
 
-CHART 01
+## Chart 01
 
 Represents weekly captured quotes in local server (downloaded with tlrec program, it runs permanently in background), FOREX symbols:
 *   EURUSD=X
@@ -29,6 +29,8 @@ Blue: Wanted ask/bid benefit margin, e.g. 0.0018 for EURUSD=X quote.
 Red: Descending quote values to the wining bid min value. 
  
 Blue columns: your local day change.
+
+## Reference stuff
 
 To download symbols NASDAQ/NYSE
 
