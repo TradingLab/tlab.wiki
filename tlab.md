@@ -1,4 +1,7 @@
 # Trading Lab program, tlab
+
+CHART 01
+
 Represents weekly captured quotes in local server (with tlrec program), FOREX symbols:
 *   EURUSD=X
 *   EURGBP=X
@@ -11,8 +14,7 @@ Represents weekly captured quotes in local server (with tlrec program), FOREX sy
 *   EURSGD=X
 *   EURNOK=X
 
-Implements an ask/bid evaluator added to the graph.
-Represent min and max profitable for bid and ask, for regular benefit margin, see Plus500 service. 
+Implements an ask/bid evaluator added to the price graph, this is the ideal sell and buy sequence for a period, non a forecast at all. Represent profitable min and max for bid and ask, this for a regular benefit margin, see Plus500 service. 
 
 Generates charts like this:
 ![](https://github.com/TradingLab/tlab/blob/master/GPB-USD%205.01.16b.png)
