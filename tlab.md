@@ -14,7 +14,7 @@ Represents weekly captured quotes in local server (downloaded with tlrec program
 *   EURSGD=X
 *   EURNOK=X
 
-Don't forget to have PostgreSQL service running in background.
+Don't forget the PostgreSQL service running in background.
 
 Implements an ask/bid evaluator added to the price graph, this is the ideal sell and buy sequence for a period, not a forecast at all. Represents profitable min and max price, to buy and sell, for a regular benefit margin, see Plus500 service. 
 
