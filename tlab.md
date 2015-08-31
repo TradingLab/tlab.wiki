@@ -2,7 +2,7 @@
 
 CHART 01
 
-Represents weekly captured quotes in local server (with tlrec program), FOREX symbols:
+Represents weekly captured quotes in local server (downloaded with tlrec program, it runs permanently in background), FOREX symbols:
 *   EURUSD=X
 *   EURGBP=X
 *   EURAUD=X
@@ -14,7 +14,9 @@ Represents weekly captured quotes in local server (with tlrec program), FOREX sy
 *   EURSGD=X
 *   EURNOK=X
 
-Implements an ask/bid evaluator added to the price graph, this is the ideal sell and buy sequence for a period, non a forecast at all. Represent profitable min and max for bid and ask, this for a regular benefit margin, see Plus500 service. 
+Don't forget to have running PostgreSQL in background.
+
+Implements an ask/bid evaluator added to the price graph, this is the ideal sell and buy sequence for a period, non a forecast at all. Represent profitable min and max buying and selling for a regular benefit margin, see Plus500 service. 
 
 Generates charts like this:
 ![](https://github.com/TradingLab/tlab/blob/master/GPB-USD%205.01.16b.png)
