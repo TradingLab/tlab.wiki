@@ -16,7 +16,7 @@ Represents weekly captured quotes in local server (downloaded with tlrec program
 
 Don't forget to have PostgreSQL service running in background.
 
-Implements an ask/bid evaluator added to the price graph, this is the ideal sell and buy sequence for a period, non a forecast at all. Represent profitable min and max buying and selling for a regular benefit margin, see Plus500 service. 
+Implements an ask/bid evaluator added to the price graph, this is the ideal sell and buy sequence for a period, not a forecast at all. Represent profitable min and max buying and selling for a regular benefit margin, see Plus500 service. 
 
 Generates charts like this:
 ![](https://github.com/TradingLab/tlab/blob/master/GPB-USD%205.01.16b.png)
