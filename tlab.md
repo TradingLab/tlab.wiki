@@ -2,17 +2,17 @@
 
 ## Chart 01
 
-Represents weekly captured quotes in local server (downloaded with tlrec program, it runs permanently in background), FOREX symbols:
-*   EURUSD=X
-*   EURGBP=X
-*   EURAUD=X
-*   EURJPY=X
-*   EURCHF=X
-*   EURSEK=X
-*   EURCAD=X
-*   EURNZD=X
-*   EURSGD=X
-*   EURNOK=X
+Represents weekly captured quotes in local server (downloaded with tlrec program, it runs permanently in background), FOREX EUR symbols relative to:
+*  EURUSD=X - US Dollar
+*  EURGBP=X - British Pound
+*  EURAUD=X - Australian Dollar
+*  EURJPY=X - Japanese Yen
+*  EURCHF=X - Swiss Franc
+*  EURSEK=X - Swedish Krone
+*  EURCAD=X - Canadian Dollar
+*  EURNZD=X - New Zealand Dollar
+*  EURSGD=X - Singapore Dollar
+*  EURNOK=X - Norwegian Krone
 
 Don't forget the PostgreSQL service running in background.
 
