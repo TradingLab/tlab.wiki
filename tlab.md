@@ -2,7 +2,7 @@
 
 ## Chart 01
 
-Represents weekly captured quotes in local server (downloaded with tlrec program, it runs permanently in background), FOREX EUR symbols relative to:
+Represents weekly captured quotes in local server (downloaded with tlrec program, it runs permanently in background), FOREX EUR ticker symbols relative to:
 *  EURUSD=X - US Dollar
 *  EURGBP=X - British Pound
 *  EURAUD=X - Australian Dollar
