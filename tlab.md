@@ -1,6 +1,6 @@
-# Trading Lab program, tlab
+## tlab Chart 01
 
-## Chart 01
+# Ideal sell and buy sequence for a period
 
 Represents weekly captured quotes in local server (downloaded with tlrec program, it runs permanently in background), FOREX EUR ticker symbols relative to:
 *  EURUSD=X - US Dollar
