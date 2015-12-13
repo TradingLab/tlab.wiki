@@ -1,4 +1,4 @@
-## tlab Chart 01
+## Chart 01
 
 # Ideal sell and buy sequence for a period
 
